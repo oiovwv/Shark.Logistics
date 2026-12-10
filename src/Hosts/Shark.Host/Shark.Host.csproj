@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Serilog.AspNetCore" Version="8.0.0" />
+    <PackageReference Include="Serilog.Sinks.Console" Version="5.0.0" />
+    <PackageReference Include="Serilog.Sinks.File" Version="5.0.0" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Caching.StackExchangeRedis" Version="8.0.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\Shark.SharedKernel\Shark.SharedKernel.csproj" />
+    <ProjectReference Include="..\..\Shark.Platform.Application\Shark.Platform.Application.csproj" />
+    <ProjectReference Include="..\..\Shark.Platform.Infrastructure\Shark.Platform.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\Shark.Platform.Api\Shark.Platform.Api.csproj" />
+    <ProjectReference Include="..\..\Modules\Wms\Shark.Wms.Application\Shark.Wms.Application.csproj" />
+    <ProjectReference Include="..\..\Modules\Wms\Shark.Wms.Infrastructure\Shark.Wms.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\Modules\Wms\Shark.Wms.Api\Shark.Wms.Api.csproj" />
+    <ProjectReference Include="..\..\Modules\Oms\Shark.Oms.Api\Shark.Oms.Api.csproj" />
+    <ProjectReference Include="..\..\Modules\Tms\Shark.Tms.Api\Shark.Tms.Api.csproj" />
+  </ItemGroup>
+</Project>

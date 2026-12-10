@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="SqlSugarCore" Version="5.1.4.196" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Shark.SharedKernel\Shark.SharedKernel.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="14.0.0" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="8.0.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Shark.SharedKernel\Shark.SharedKernel.csproj" />
+    <ProjectReference Include="..\Shark.Platform.Domain\Shark.Platform.Domain.csproj" />
+  </ItemGroup>
+</Project>

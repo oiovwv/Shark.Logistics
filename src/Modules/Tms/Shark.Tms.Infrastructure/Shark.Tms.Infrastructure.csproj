@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\Shark.SharedKernel\Shark.SharedKernel.csproj" />
+    <ProjectReference Include="..\Shark.Tms.Domain\Shark.Tms.Domain.csproj" />
+    <ProjectReference Include="..\Shark.Tms.Application\Shark.Tms.Application.csproj" />
+  </ItemGroup>
+</Project>

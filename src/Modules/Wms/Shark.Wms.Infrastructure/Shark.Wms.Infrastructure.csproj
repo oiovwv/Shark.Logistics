@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="SqlSugarCore" Version="5.1.4.196" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="8.0.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\Shark.SharedKernel\Shark.SharedKernel.csproj" />
+    <ProjectReference Include="..\Shark.Wms.Domain\Shark.Wms.Domain.csproj" />
+    <ProjectReference Include="..\Shark.Wms.Application\Shark.Wms.Application.csproj" />
+  </ItemGroup>
+</Project>

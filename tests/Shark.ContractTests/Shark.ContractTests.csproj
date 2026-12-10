@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.11.1" />
+    <PackageReference Include="xunit" Version="2.9.2" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" />
+  </ItemGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Shark.Testing\Shark.Testing.csproj" />
+    <ProjectReference Include="..\..\src\Shark.SharedKernel\Shark.SharedKernel.csproj" />
+    <ProjectReference Include="..\..\src\Shark.Platform.Application\Shark.Platform.Application.csproj" />
+    <ProjectReference Include="..\..\src\Shark.Platform.Api\Shark.Platform.Api.csproj" />
+    <ProjectReference Include="..\..\src\Modules\Wms\Shark.Wms.Domain\Shark.Wms.Domain.csproj" />
+    <ProjectReference Include="..\..\src\Modules\Wms\Shark.Wms.Application\Shark.Wms.Application.csproj" />
+    <ProjectReference Include="..\..\src\Modules\Wms\Shark.Wms.Api\Shark.Wms.Api.csproj" />
+  </ItemGroup>
+</Project>

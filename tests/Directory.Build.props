@@ -1,0 +1,12 @@
+<Project>
+  <!-- Shared build settings for the new modular-monolith skeleton.
+       Scoped to src/ (and tests/) so the legacy Shark.Admin.* projects are untouched. -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+</Project>
